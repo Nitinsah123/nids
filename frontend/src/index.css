@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-white font-mono overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-cyber-glass backdrop-blur-md border border-white/10 shadow-lg;
+  }
+  .neon-text {
+    text-shadow: 0 0 10px rgba(0, 255, 157, 0.7);
+  }
+  .neon-border {
+    box-shadow: 0 0 10px rgba(0, 255, 157, 0.3);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #00ccff;
+  border-radius: 4px;
+  opacity: 0.5;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ffff;
+  opacity: 1;
+}
